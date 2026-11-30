@@ -1,9 +1,10 @@
+# Post hidden on 11/30/26 because I just don't like it. It's a rant and it's probably not entirely right.
 +++
 title = "Game of Open Source Politics"
 omit_header_text = false
 date = 2026-09-21T14:14:00-06:00
 summary = 'A Rant of Opinions and Assholes'
-draft = false
+draft = true
 +++
 # Nothing is sacred 
 I realize I am some smaller-than-microscopic nobody shouting into the void that is the internet, but recently I came across something that bothered me.
