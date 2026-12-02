@@ -3,7 +3,7 @@ title = "Follow up to last post"
 omit_header_text = false
 date = 2026-11-13T13:04:00-06:00
 summary = "I wouldn't say I changed my mind, but I have calmed down"
-draft = false
+draft = true
 +++
 # Obligatory post after 1 month
 
